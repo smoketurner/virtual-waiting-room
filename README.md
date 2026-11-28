@@ -20,6 +20,12 @@ built. [`tasks.md`](./.kiro/specs/virtual-waiting-room/tasks.md) is the record o
 - [`docs/RUNBOOK.md`](./docs/RUNBOOK.md): running an event: controls, readiness checklist,
   alarms, what to do when the queue stops moving.
 - [`docs/adr/`](./docs/adr/): architecture decision records.
+- `crates/*/README.md`: what each crate is for. One crate per Lambda
+  ([`assign_position`](./crates/assign_position), [`open_event`](./crates/open_event),
+  [`read`](./crates/read), [`controller`](./crates/controller),
+  [`generate_token`](./crates/generate_token), [`nojs`](./crates/nojs),
+  [`admin`](./crates/admin)), the shared library [`wr-common`](./crates/wr-common), and the local
+  test tools in [`harness`](./crates/harness).
 - [`.kiro/specs/virtual-waiting-room/tasks.md`](./.kiro/specs/virtual-waiting-room/tasks.md):
   build status, item by item.
 
